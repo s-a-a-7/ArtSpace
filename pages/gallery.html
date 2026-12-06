@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArtSpace - Галерея работ</title>
+    <link rel="icon" type="image/jpg" href="../images/icons/icon.jpg">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <header class="topbar" id="siteHeader"></header>
+
+    <main>
+        <h1>Галерея работ</h1>
+
+        <div class="filter-bar">
+            <input type="search" id="searchInput" placeholder="Поиск по названию...">
+
+            <select id="authorFilter">
+                <option value="all">Все авторы</option>
+            </select>
+
+            <select id="sortFilter">
+                <option value="default">По умолчанию</option>
+                <option value="date">Сначала недавние</option>
+                <option value="title">По названию</option>
+            </select>
+
+            <button id="resetFilters" class="btn btn-small">Сбросить</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+    </main>
+
+    <footer class="site-footer" id="siteFooter"></footer>
+
+    <script type="module" src="../js/script.js"></script>
+</body>
+</html>
